@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on my  own E-Mail Client and its Website<br>🌱 I’m currently learning Rust, C, C++, C#, Go, PHP, Kotlin, TypeScript, Objective C, Swift,
+🔭 I’m currently working on my  own E-Mail Client and its Website<br>🌱 I’m currently learning Rust, C, C++, C#, Go, PHP, Kotlin, TypeScript, Objective C, Swift and Dart
 
 
 # 💻 Tech Stack:
